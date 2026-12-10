@@ -123,7 +123,21 @@ button { cursor: pointer; }
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.project-open { color: inherit; background: none; border: 0; padding: 0; text-align: left; font-weight: inherit; }
+.project-open { color: inherit; background: none; border: 0; padding: 0; text-align: left; text-decoration: none; font-weight: inherit; }
+.project-details {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  right: 10px;
+  min-height: 36px;
+  padding-inline: 12px;
+  border: 1px solid #fff9ee80;
+  border-radius: 5px;
+  color: inherit;
+  background: #191b14e6;
+  font-size: 14px;
+}
+.project-details:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .project-open::after { content: ""; position: absolute; inset: 0; }
 .project-open::before {
   content: "→";
