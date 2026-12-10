@@ -23,4 +23,3 @@
 | 餐盤筆記 | 用照片或文字記錄餐點，查看每日的熱量與營養估算。 | [網站](https://meal-lens-friends.price-island-tw-1103.workers.dev/) · [GitHub](https://github.com/gord992001/meal-lens-friends) |
 | Amber Flight | 從 Mac 原作移植的單檔網頁飛行遊戲，GitHub 保留原始測試紀錄與截圖。 | [遊玩](https://gord992001.github.io/amber-flight/) · [GitHub](https://github.com/gord992001/amber-flight) |
 | 圓形燈頭檯燈 | 旋轉 3D 檯燈、調整燈頭角度，並透過爆炸圖查看零件位置。 | [體驗](https://gord992001.github.io/lamp-webgl/) · [GitHub](https://github.com/gord992001/lamp-webgl) |
-| Mac 公寓檢視器 | 在瀏覽器旋轉檢視 Mac 原版的 3D 公寓格局，原始碼收錄初版與修正版。 | [體驗](https://gord992001.github.io/apartment-viewer-mac/) · [GitHub](https://github.com/gord992001/apartment-viewer-mac) |
