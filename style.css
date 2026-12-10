@@ -87,23 +87,27 @@ button { cursor: pointer; }
 .filter-count { color: var(--muted); font-size: .85em; margin-left: .35em; }
 .search { border-bottom: 1px solid var(--line); width: min(100%, 215px); }
 .search::placeholder { color: var(--muted); }
-.grid { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 12px; }
+.project-section {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-bottom: clamp(28px, 4vw, 58px);
+}
+.project-section h2 { margin: 0 0 14px; font-size: clamp(23px, 2.1vw, 32px); }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .project {
   position: relative;
   isolation: isolate;
   display: flex;
   align-items: end;
   overflow: hidden;
-  min-height: clamp(176px, 14vw, 246px);
-  grid-column: span 5;
+  min-height: 205px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
   background: #35412d;
   color: #fff9ee;
   border-radius: 7px;
   transition: box-shadow .25s, transform .25s;
 }
-.grid:not(.is-filtered) .project:nth-child(1) { grid-column: span 10; }
-.grid:not(.is-filtered) .project:nth-child(2) { grid-column: span 6; }
-.grid:not(.is-filtered) .project:nth-child(3) { grid-column: span 4; }
 .project:hover, .project:focus-within { transform: translateY(-3px); box-shadow: 0 8px 21px #15190f35; }
 .thumb, .project::after { position: absolute; inset: 0; z-index: -1; }
 .thumb { transition: transform .4s ease; }
@@ -183,8 +187,6 @@ dialog::backdrop { background: #13180db3; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grid .project, .grid:not(.is-filtered) .project:nth-child(n) { grid-column: auto; }
-  .grid:not(.is-filtered) .project:first-child { grid-column: span 2; }
 }
 @media (max-width: 580px) {
   .nav nav { font-size: 14px; }
@@ -195,9 +197,8 @@ dialog::backdrop { background: #13180db3; }
   }
   .intro { padding: 28px 0 44px; }
   .intro h1, .intro p { text-shadow: 0 2px 14px #12170b; }
-  .grid, .grid:not(.is-filtered) .project:first-child { grid-column: auto; }
   .grid { grid-template-columns: minmax(0, 1fr); }
-  .project { min-height: 182px; }
+  .project { aspect-ratio: 16 / 10; }
   .toolbar { padding-block: 14px; gap: 8px; }
   .filters button { padding-inline: 7px; font-size: 14px; }
   .search { width: 100%; }
