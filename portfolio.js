@@ -10,7 +10,8 @@ const detailActions = dialog.querySelector('.detail-actions');
 
 const projects = [...grid.querySelectorAll('.project')].map(card => ({
   card,
-  button: card.querySelector('.project-open'),
+  title: card.querySelector('.project-open').textContent,
+  detailsButton: card.querySelector('.project-details, button.project-open'),
   description: card.querySelector('.caption p').textContent,
   details: card.querySelector('template').content,
   category: card.dataset.category,
@@ -22,7 +23,7 @@ function updateProjects() {
   grid.classList.toggle('is-filtered', category !== 'all' || query !== '');
   let visible = 0;
   for (const project of projects) {
-    const text = [project.button.textContent, project.description, project.details.textContent];
+    const text = [project.title, project.description, project.details.textContent];
     const matches = (category === 'all' || category === project.category) &&
       text.join(' ').toLowerCase().includes(query);
     project.card.hidden = !matches;
@@ -51,8 +52,8 @@ search.addEventListener('input', updateProjects);
 updateProjects();
 
 for (const project of projects) {
-  project.button.addEventListener('click', () => {
-    detailTitle.textContent = project.button.textContent;
+  project.detailsButton.addEventListener('click', () => {
+    detailTitle.textContent = project.title;
     detailDescription.textContent = project.description;
     detailActions.replaceChildren(project.details.cloneNode(true));
     dialog.showModal();
