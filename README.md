@@ -1,6 +1,6 @@
 # SaHua Lab｜沙華實驗室
 
-收錄沙華的互動網站、網頁遊戲、攝影作品與 Android 應用程式。
+收錄沙華的互動網站、網頁遊戲、攝影作品與 Windows、Android 應用程式。
 
 ## 專案介紹
 
@@ -10,7 +10,8 @@
 | 啾啾彈珠台 | 以鳥兒為主題的網頁彈珠台，用擋板把彈珠打回場內。 | [遊玩](https://gord992001.github.io/chiu-chiu-pinball/) · [GitHub](https://github.com/gord992001/chiu-chiu-pinball) |
 | 啾啾錶面與養成 App | Wear OS 錶面依日夜與天氣換景，點白頭翁可觸發動畫，搭配「啾啾日記」記錄養成進度。 | 目前無公開下載 |
 | 一樹四季 | 在互動式 3D 草原調整季節和時段，觀察樹、落葉和小動物隨環境變化。 | [體驗](https://gord992001.github.io/wandering-tree/) · [GitHub](https://github.com/gord992001/wandering-tree) |
-| 懸浮歌詞 | Android 懸浮視窗，可顯示 YouTube Music 同步歌詞，並控制播放、暫停與切歌。 | 目前無公開下載 |
+| 懸浮歌詞｜Windows | 在桌面上顯示 YouTube Music 同步歌詞，雙擊可切換純歌詞模式，支援置頂、透明度調整及進度跳轉。 | [下載 Windows x64 版](https://github.com/gord992001/FloatLyrics-Windows/releases/download/v0.4.1/FloatLyrics-Windows-x64.zip) · [版本說明](https://github.com/gord992001/FloatLyrics-Windows/releases/tag/v0.4.1) · [GitHub](https://github.com/gord992001/FloatLyrics-Windows) |
+| 懸浮歌詞｜Android | Android 懸浮視窗，可顯示 YouTube Music 同步歌詞，並控制播放、暫停與切歌。 | 目前無公開下載 |
 | 比價島 | 追蹤個人購物清單，可依關鍵字與價格條件整理商品報價。 | [預覽站](https://price-island-preview.price-island-tw-1103.workers.dev/) · [GitHub](https://github.com/gord992001/price-island) |
 | SaHua 攝影作品集 | 以縮圖瀏覽沙華的攝影作品，並開啟原圖觀看細節。 | [作品集](https://gord992001.github.io/sahua-photo/) · [GitHub](https://github.com/gord992001/sahua-photo) |
 | FILMROOM | 在瀏覽器內套用底片風格 LUT、調整強度、比較原圖並匯出 PNG。 | [調色室](https://gord992001.github.io/filmroom-pages/) · [GitHub](https://github.com/gord992001/filmroom) |
